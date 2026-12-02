@@ -437,7 +437,7 @@ class SuppressionByPostCodeFeatureSpec
 
     }
 
-    //  TODO Fails Suppression not applied when customer has 2 or more matching postcodes
+    //  TODO DTD-4686 Fails Suppression not applied when customer has 2 or more matching postcodes
     ignore("Suppression applied to customer latest postcode 3 postcodes", WIP, DTD_400) { context =>
       Given("suppression configuration data is created")
       val suppressionRequest = SuppressionRequest(
